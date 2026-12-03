@@ -8,6 +8,7 @@ export async function GET(req:NextRequest,{
 }){
 
   const {id} = await params;
+  
   console.log(`===> ProId: `, id)
 
   const response = await fetch(`${process.env.DUMMY_BASE_URL}/products/${id}`);
